@@ -40,7 +40,7 @@ function App() {
                 </div>
 
                 {/* Submit Button */}
-                <button className="bg-blue-500 mt-4 py-2 px-3 rounded cursor-pointertext-text-white w-[100%]">
+                <button className="bg-blue-500 mt-4 py-2 px-3 rounded cursor-pointertext-text-white w-[100%] hover:bg-transparent hover:outline-[#777] hover:text-[#000]">
                   Sign Up
                 </button>
 
